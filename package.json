@@ -1,0 +1,12 @@
+{
+  "name": "syncbrief-ai",
+  "version": "0.1.0",
+  "private": false,
+  "description": "A local-first AI collaboration brief builder for clearer team alignment.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node --check alignment-engine.js && node --check app.js && node --check server.mjs && node smoke-test.mjs"
+  },
+  "license": "MIT"
+}

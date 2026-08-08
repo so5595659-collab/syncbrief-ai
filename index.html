@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SyncBrief AI is a local-first AI collaboration brief builder for clearer team alignment.">
+    <title>SyncBrief AI | Give the team a shared shape</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar"><a class="brand" href="./"><span class="brand-mark">SB</span><span>SyncBrief <span class="brand-muted">/ AI</span></span></a><div class="runtime-status"><span class="status-dot"></span> Local team context</div></header>
+      <main>
+        <section class="intro"><div class="intro-copy"><span class="eyebrow">Team alignment workspace</span><h1>Give the team<br><em>a shared shape.</em></h1><p>SyncBrief turns scattered updates into progress, decisions, blockers, and the next coordination move.</p></div><div class="intro-note"><span class="note-index">01</span><span>Updates stay local. Alignment stays visible.</span></div></section>
+        <section class="workspace">
+          <div class="input-column"><div class="section-label"><span>Input / 01</span><span class="label-rule"></span><span>Team stream</span></div><form id="sync-form" class="sync-form"><label for="topic-input">Brief topic</label><input id="topic-input" type="text" placeholder="e.g. Private research workspace" autocomplete="off"><label for="updates-input">Add updates, one signal per line</label><textarea id="updates-input" rows="11" placeholder="Progress: ...\nDecision: ...\nBlocker: ...\nAsk: ...\nRisk: ..."></textarea><div class="form-footer"><span id="status-line">Private and ready</span><div><button type="button" class="button button-ghost" id="clear-button">Clear</button><button type="submit" class="button button-primary">Build sync brief <span>↗</span></button></div></div></form><button id="example-button" class="example-link" type="button">Load a sample team stream <span>→</span></button></div>
+          <div class="report-column"><div class="section-label"><span>Output / 02</span><span class="label-rule"></span><span>Sync brief</span></div><div id="report-panel" class="report-panel"><div class="report-placeholder"><span class="placeholder-mark">SB</span><p>Your sync brief will appear here.</p></div></div></div>
+        </section>
+        <section class="history-section"><div class="section-label"><span>Archive / 03</span><span class="label-rule"></span><span>Local history</span></div><div id="history-list" class="history-list"></div></section>
+      </main>
+      <footer class="footer"><span>SyncBrief AI</span><span>Updates to alignment</span><span>No API key required</span></footer>
+    </div>
+    <div id="toast" class="toast" role="status"></div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
